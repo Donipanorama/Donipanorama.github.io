@@ -1,0 +1,105 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ background-image: url('Background.png/colorful-7764125.jpg');
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-attachment: fixed;
+ margin: 0;
+ padding: 20px;
+}
+
+.form-container {
+max-width: 500px;
+margin: auto;
+background: rgba(255, 255, 255, 0.9);
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+text-align: center;
+color: #2c3e50;
+margin-bottom: 25px;
+}
+
+.form-group {
+margin-bottom: 20px;
+}
+
+label {
+display: block;
+margin-bottom: 6px;
+color: #34495e;
+font-weight: 500;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+select {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 6px;
+box-sizing: border-box;
+transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus {
+border-color: #2980b9;
+outline: none;
+}
+
+button {
+width: 100%;
+padding: 12px;
+background-color: #2980b9;
+color: white;
+border: none;
+border-radius: 6px;
+font-size: 16px;
+cursor: pointer;
+transition: background 0.3s;
+}
+
+button:hover {
+background-color: #1f6391;
+}
+
+/* --- BAGIAN KRUSIAL YANG DIPERBAIKI --- */
+
+/* Gaya dasar untuk kontainer pesan (Menggunakan opacity untuk sembunyi/tampil) */
+.result {
+margin-top: 15px;
+padding: 10px;
+border-radius: 5px;
+text-align: center;
+font-weight: bold;
+opacity: 0; /* Mulai dengan tersembunyi */
+transition: opacity 0.3s ease, background-color 0.3s; /* Transisi yang halus */
+min-height: 20px; /* Agar div tidak 'loncat' saat kosong */
+}
+
+/* Gaya untuk loading (OPACITY: 1 membuat pesan muncul) */
+.result.loading {
+background-color: #ffc107; /* Kuning */
+color: #333;
+opacity: 1; 
+}
+
+/* Gaya untuk sukses (OPACITY: 1 membuat pesan muncul) */
+.result.success {
+background-color: #28a745; /* Hijau */
+color: white;
+opacity: 1; 
+}
+
+/* Gaya untuk error (OPACITY: 1 membuat pesan muncul) */
+.result.error {
+background-color: #dc3545; /* Merah */
+color: white;
+opacity: 1; 
+}
