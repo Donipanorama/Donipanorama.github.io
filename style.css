@@ -1,6 +1,6 @@
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
- background-image: url('Background.png/colorful-7764125.jpg');
+ background-image: url('Background.png/colorful-7764127.jpg');
  background-size: cover;
  background-position: center;
  background-repeat: no-repeat;
@@ -15,7 +15,7 @@ margin: auto;
 background: rgba(255, 255, 255, 0.9);
 padding: 30px;
 border-radius: 10px;
-box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 h2 {
@@ -38,13 +38,15 @@ font-weight: 500;
 input[type="text"],
 input[type="number"],
 input[type="email"],
+input[type="file"],
 select {
-width: 100%;
-padding: 10px;
-border: 1px solid #ccc;
-border-radius: 6px;
-box-sizing: border-box;
-transition: border-color 0.3s;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+  font-size: 14px;
 }
 
 input:focus,
@@ -56,7 +58,7 @@ outline: none;
 button {
 width: 100%;
 padding: 12px;
-background-color: #2980b9;
+background-color: #4caf50;
 color: white;
 border: none;
 border-radius: 6px;
@@ -66,9 +68,15 @@ transition: background 0.3s;
 }
 
 button:hover {
-background-color: #1f6391;
+background-color: #45a049;
 }
 
+#preview-gambar,
+#preview-video {
+  margin-top: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
 /* --- BAGIAN KRUSIAL YANG DIPERBAIKI --- */
 
 /* Gaya dasar untuk kontainer pesan (Menggunakan opacity untuk sembunyi/tampil) */
@@ -101,5 +109,5 @@ opacity: 1;
 .result.error {
 background-color: #dc3545; /* Merah */
 color: white;
-opacity: 1; 
+opacity: 1;
 }
